@@ -78,6 +78,7 @@ rosidl_generate_interfaces(${PROJECT_NAME}
   "msg/ParameterRuntimeArray.msg"
   "msg/FrontSteerDriveCmd.msg"
   "msg/FrontSteerDriveStu.msg"
+  "msg/SweepMotorCtrCmd.msg"
   #---srv---
   "srv/ChargePileWifi.srv"
   "srv/TurnoffPcPower.srv"
