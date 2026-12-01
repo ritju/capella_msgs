@@ -33,6 +33,10 @@ rosidl_generate_interfaces(${PROJECT_NAME}
   #---msg--
   "msg/State.msg"
   "msg/Polygons.msg"
+  "msg/RoadSample.msg"
+  "msg/SideBoundary.msg"
+  "msg/RoadModel.msg"
+  "msg/RoadModelArray.msg"
   #---srv---
   #---action---
   "action/ComputeRightEdgePath.action"
