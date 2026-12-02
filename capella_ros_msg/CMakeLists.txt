@@ -80,6 +80,8 @@ rosidl_generate_interfaces(${PROJECT_NAME}
   "msg/FrontSteerDriveCmd.msg"
   "msg/FrontSteerDriveStu.msg"
   "msg/SweepMotorCtrCmd.msg"
+  "msg/VehiclePointCloud.msg"
+  "msg/VehiclePointCloudArray.msg"
   #---srv---
   "srv/ChargePileWifi.srv"
   "srv/TurnoffPcPower.srv"
