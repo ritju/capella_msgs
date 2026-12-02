@@ -73,6 +73,13 @@ rosidl_generate_interfaces(${PROJECT_NAME}
   "msg/PolygonWithId.msg"
   "msg/PolygonsWithId.msg"
   "msg/BSplineSegment.msg"
+  "msg/ParameterDefinition.msg"
+  "msg/ParameterDefinitionArray.msg"
+  "msg/ParameterRuntime.msg"
+  "msg/ParameterRuntimeArray.msg"
+  "msg/FrontSteerDriveCmd.msg"
+  "msg/FrontSteerDriveStu.msg"
+  "msg/SweepMotorCtrCmd.msg"
   #---srv---
   "srv/ChargePileWifi.srv"
   "srv/TurnoffPcPower.srv"
