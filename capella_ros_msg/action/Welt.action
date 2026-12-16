@@ -1,3 +1,4 @@
+# position.z 表示 10 普通自搜索，20 通道内外部点，30 通道外外部点，40 原地停车（只转向）
 geometry_msgs/PoseStamped goal_pose
 ---
 #result defination
